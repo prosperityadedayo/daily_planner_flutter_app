@@ -1,11 +1,11 @@
-# 📅 Daily Planner App (Flutter)
+# Daily Planner App (Flutter)
 
 A simple **Daily Planner mobile application** built with **Flutter** as a class project.  
 The app helps users organize daily tasks, track progress, and stay productive using a clean and user-friendly interface.
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Intro / Onboarding Screens**
     - Three swipeable introduction screens
@@ -29,22 +29,21 @@ The app helps users organize daily tasks, track progress, and stay productive us
     - Data persists after app restart
 
 ---
+### 📱 Screenshots
 
-## 📱 Screenshots
+#### Intro Screens
+| Screen 1 | Screen 2 | Screen 3 |
+|---------|---------|---------|
+| ![](lib/screenshots/intro_1.png) | ![](lib/screenshots/intro_2.png) | ![](lib/screenshots/intro_3.png) |
 
-> Screenshots are stored in the `screenshots/` folder.
+#### Main Screens
+| Tasks Page | Add / Edit Task |
+|-----------|----------------|
+| ![](lib/screenshots/task_page.png) | ![](lib/screenshots/add_task.png) |
 
-### Intro Screens
-![Intro Screen 1](lib/screenshots/intro_1.png)
-![Intro Screen 2](lib/screenshots/intro_2.png)
-![Intro Screen 3](lib/screenshots/intro_3.png)
-
-### Main Screens
-![Tasks Page](lib/screenshots/task_page.png)
-![Add or Edit Task](lib/screenshots/add_task.png)
-![Search Task](lib/screenshots/search_task.png)
-![Delete task](lib/screenshots/delete_task.png)
-
+| Search Task | Delete Task |
+|------------|-------------|
+| ![](lib/screenshots/search_task.png) | ![](lib/screenshots/delete_task.png) |
 
 ---
 
